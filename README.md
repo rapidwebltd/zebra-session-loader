@@ -38,3 +38,4 @@ DCOM_MAIN_DATABASE_NAME=dbname
 ```
 
 Now any page that includes `vendor/autoload.php` will automatically use database powered sessions, provided by Zebra sessions.
+> **Archived package:** This package starts database sessions as a Composer autoload side effect and depends on obsolete database/bootstrap packages. It is no longer maintained. Configure PHP sessions explicitly, or use the database session driver provided by your framework.
